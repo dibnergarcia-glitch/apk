@@ -1,33 +1,15 @@
 {
-  "name": "Metas de Pedidos · Matsuri To Go",
-  "short_name": "Metas",
+  "name": "Matsuri To Go · Metas de Pedidos",
+  "short_name": "Matsuri To Go",
   "description": "Controle offline de metas de pedidos semanais do Matsuri To Go.",
-  "lang": "pt-BR",
-  "dir": "ltr",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#0a0606",
-  "theme_color": "#d81b2c",
+  "background_color": "#d61f26",
+  "theme_color": "#d61f26",
   "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
