@@ -1,0 +1,9 @@
+{
+  "appId": "com.metasdepedidos.app",
+  "appName": "Metas de Pedidos",
+  "webDir": "www",
+  "backgroundColor": "#0a0606",
+  "android": {
+    "backgroundColor": "#0a0606"
+  }
+}
